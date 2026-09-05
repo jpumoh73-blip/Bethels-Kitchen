@@ -1,0 +1,113 @@
+.notfound-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fafafa;
+  padding: 20px;
+}
+
+.notfound-content {
+  text-align: center;
+  max-width: 600px;
+}
+
+.notfound-content h1 {
+  font-size: 140px;
+  color: #c8a96a;
+  margin: 0;
+  line-height: 1;
+}
+
+.notfound-content h2 {
+  margin: 20px 0 15px;
+  color: #222;
+  font-size: 42px;
+}
+
+.notfound-content p {
+  color: #666;
+  font-size: 18px;
+  line-height: 1.8;
+  margin-bottom: 40px;
+}
+
+.notfound-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.home-btn,
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.home-btn {
+  background: #c8a96a;
+  color: #fff;
+}
+
+.home-btn:hover {
+  background: #ad8e50;
+}
+
+.back-btn {
+  background: transparent;
+  color: #222;
+  border: 2px solid #c8a96a;
+}
+
+.back-btn:hover {
+  background: #c8a96a;
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .notfound-content h1 {
+    font-size: 100px;
+  }
+
+  .notfound-content h2 {
+    font-size: 32px;
+  }
+
+  .notfound-content p {
+    font-size: 16px;
+  }
+
+  .notfound-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .home-btn,
+  .back-btn {
+    width: 220px;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .notfound-content h1 {
+    font-size: 80px;
+  }
+
+  .notfound-content h2 {
+    font-size: 26px;
+  }
+
+  .notfound-content p {
+    font-size: 15px;
+  }
+}

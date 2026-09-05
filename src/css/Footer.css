@@ -1,0 +1,167 @@
+.footer {
+  margin-top: 80px;
+  background: #171310;
+  color: #fff;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1.3fr 1fr;
+  gap: 50px;
+  padding: 70px 20px;
+}
+
+.footer-column h3 {
+  color: #c8a96a;
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+.footer-brand p {
+  max-width: 330px;
+  color: #cfcfcf;
+  line-height: 1.8;
+  margin: 20px 0;
+}
+
+.footer-logo {
+  text-decoration: none;
+  color: #fff;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.footer-logo span {
+  color: #c8a96a;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 12px;
+}
+
+.footer-column ul li a {
+  color: #ccc;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-column ul li a:hover {
+  color: #c8a96a;
+  padding-left: 5px;
+}
+
+.whatsapp-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 20px;
+  background: #c8a96a;
+  color: #171310;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.whatsapp-btn:hover {
+  transform: translateY(-3px);
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+  color: #ccc;
+}
+
+.contact-item svg {
+  color: #c8a96a;
+  min-width: 18px;
+}
+
+.contact-item a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+.contact-item a:hover {
+  color: #c8a96a;
+}
+
+.social-links {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.social-links a {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #29231f;
+  color: #fff;
+  border-radius: 50%;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.social-links a:hover {
+  background: #c8a96a;
+  color: #171310;
+  transform: translateY(-3px);
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-bottom-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+.footer-bottom p {
+  margin: 0;
+  color: #999;
+  font-size: 14px;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 900px) {
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    padding: 50px 20px;
+    gap: 35px;
+  }
+
+  .footer-bottom-content {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .footer-logo {
+    font-size: 25px;
+  }
+}
