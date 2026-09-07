@@ -20,6 +20,7 @@ function FoodCard({ food }) {
         <h3>{food.name}</h3>
 
         <p className="price">₦{food.price.toLocaleString()}</p>
+        <p className= "food-description">{food.description}</p>
 
         <div className="food-buttons">
 

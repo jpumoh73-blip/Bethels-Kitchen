@@ -5,7 +5,7 @@ import friedRice from "../assets/images/foods/fried-rice.jpg";
 import egusi from "../assets/images/foods/egusi.jpg";
 import chicken from "../assets/images/foods/chicken.jpg";
 import spaghetti from "../assets/images/foods/spaghetti.jpg";
-import asianFriedRice from "../assets/images/foods/asianfriedrice.jpg";
+import asianFriedRice from "../assets/images/foods/asianFriedRice.jpg";
 import shawarma from "../assets/images/foods/shawarma.jpg";
 import noodles from "../assets/images/foods/noodles.jpg";
 
