@@ -1,7 +1,7 @@
 import "../css/Gallery.css";
 
 import jollof from "../assets/images/foods/jollof.jpg";
-import friedRice from "../assets/images/foods/fried-rice.jpg";
+import specialfriedrice from "../assets/images/foods/special-fried-rice.jpg";
 import egusi from "../assets/images/foods/egusi.jpg";
 import chicken from "../assets/images/foods/chicken.jpg";
 import spaghetti from "../assets/images/foods/spaghetti.jpg";
@@ -17,8 +17,8 @@ const galleryImages = [
   },
   {
     id: 2,
-    image: friedRice,
-    title: "Fried Rice",
+    image: specialfriedrice,
+    title: "Special Fried Rice",
   },
   {
     id: 3,

@@ -12,6 +12,7 @@ import Contact from "./pages/Contact";
 import Gallery from "./pages/Gallery";
 import NotFound from "./pages/NotFound";
 
+
 function App() {
   return (
     <Routes>

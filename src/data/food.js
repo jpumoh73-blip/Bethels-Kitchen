@@ -1,5 +1,5 @@
 import jollof from "../assets/images/foods/jollof.jpg";
-import friedRice from "../assets/images/foods/fried-rice.jpg";
+import specialfriedRice from "../assets/images/foods/special-fried-rice.jpg";
 import egusi from "../assets/images/foods/egusi.jpg";
 import chicken from "../assets/images/foods/chicken.jpg";
 
@@ -15,10 +15,10 @@ const foods = [
   },
   {
     id: 2,
-    name: "Fried Rice",
-    description: "2 litres & 4pcs of mixed protein(turkey & fish)",
+    name: " SpecialFried Rice",
+    description: "2 litres & 4pcs of mixed protein",
     price: 30000,
-    image: friedRice,
+    image: specialfriedRice,
     category: "Rice",
     rating: 9.3,
   },
