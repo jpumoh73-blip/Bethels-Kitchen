@@ -23,8 +23,7 @@ function Hero() {
 
           <p>
             Welcome to <strong>Bethel's Kitchen</strong>.
-            We prepare fresh homemade meals for birthdays,
-            weddings, offices, family events and everyday
+            We prepare fresh homemade meals for weddings, offices, family events and everyday
             cravings.
           </p>
 
@@ -40,15 +39,17 @@ function Hero() {
         </div>
 
         <motion.div
-          className="hero-image"
-          animate={{ y: [0, -15, 0] }}
-          transition={{
-            repeat: Infinity,
-            duration: 4,
-          }}
-        >
-          <img src={heroImage} alt="Delicious Food" />
-        </motion.div>
+  className="hero-image"
+  initial={{ opacity: 0, x: 100 }}
+  animate={{ opacity: 1, x: 0 }}
+  transition={{ duration: 0.8 }}
+>
+  <img
+    src={heroImage}
+    alt="Delicious Food"
+    onError={() => console.log("Image failed to load")}
+  />
+</motion.div>
 
       </div>
     </section>

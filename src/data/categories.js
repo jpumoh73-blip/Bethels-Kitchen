@@ -24,11 +24,7 @@ const categories = [
     name: "Small Chops",
     icon: "🍔",
   },
-  {
-    id: 6,
-    name: "Cakes",
-    icon: "🎂",
-  },
+  
 ];
 
 export default categories;

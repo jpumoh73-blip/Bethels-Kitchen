@@ -75,7 +75,7 @@ ${formData.message}`;
 
           <p>
             Let Bethel's Kitchen take care of the food.
-            Whether it's a birthday, wedding, office event,
+            Whether it's wedding, office event,
             family gathering or special celebration, we're
             ready to make your event delicious.
           </p>
@@ -224,10 +224,6 @@ ${formData.message}`;
               >
                 <option value="">
                   Select event type
-                </option>
-
-                <option value="birthday">
-                  Birthday
                 </option>
 
                 <option value="wedding">

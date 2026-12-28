@@ -1,119 +1,164 @@
+
+/* =========================
+   MENU PAGE
+========================= */
+
 .menu-page {
-  padding: 90px 20px;
-  background: #fafafa;
+  position: relative;
   min-height: 100vh;
+  padding: 110px 0;
+  background: #080808;
+  overflow: hidden;
+  isolation: isolate;
 }
 
-/* Header */
+.menu-page::before {
+  content: "";
+  position: absolute;
+  top: 5%;
+  right: -180px;
+  width: 450px;
+  height: 450px;
+  background: rgba(250, 204, 21, 0.07);
+  filter: blur(130px);
+  border-radius: 50%;
+  z-index: -1;
+}
+
+/* MENU HEADER */
 
 .menu-header {
+  max-width: 750px;
+  margin: 0 auto 45px;
   text-align: center;
-  margin-bottom: 40px;
 }
 
-.menu-header span {
-  color: #c8a96a;
-  font-weight: 700;
-  letter-spacing: 2px;
-  font-size: 14px;
+.menu-header > span {
+  display: inline-block;
+  color: #facc15;
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
 }
 
 .menu-header h1 {
-  font-size: 48px;
-  margin: 15px 0;
-  color: #222;
+  color: #ffffff;
+  font-size: clamp(2.3rem, 5vw, 3.5rem);
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 20px;
 }
 
 .menu-header h1 span {
-  color: #c8a96a;
+  display: block;
+  color: #facc15;
 }
 
 .menu-header p {
-  max-width: 650px;
-  margin: auto;
-  color: #666;
+  color: #a3a3a3;
+  font-size: 1rem;
   line-height: 1.8;
 }
 
-/* Categories */
+/* CATEGORY FILTER */
 
 .category-filter {
   display: flex;
+  align-items: center;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 15px;
-  margin: 40px 0;
+  gap: 12px;
+  margin: 35px 0 45px;
 }
 
 .category-filter button {
-  padding: 10px 22px;
-  border: none;
-  background: #fff;
-  color: #333;
+  padding: 11px 22px;
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid rgba(250, 204, 21, 0.18);
   border-radius: 30px;
-  cursor: pointer;
+  color: #d4d4d4;
+  font-size: 0.9rem;
   font-weight: 600;
-  transition: .3s;
-  box-shadow: 0 4px 12px rgba(0,0,0,.08);
+  cursor: pointer;
+  transition: all 0.3s ease;
 }
 
 .category-filter button:hover,
 .category-filter button.active {
-  background: #c8a96a;
-  color: white;
+  background: #facc15;
+  border-color: #facc15;
+  color: #080808;
+  box-shadow: 0 5px 18px rgba(250, 204, 21, 0.13);
 }
 
-/* Grid */
+/* FOOD GRID */
 
 .menu-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(270px,1fr));
-  gap: 30px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  align-items: stretch;
 }
 
-/* Empty */
+/* EMPTY SEARCH RESULT */
 
 .no-food {
+  padding: 65px 20px;
+  margin-top: 25px;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(250, 204, 21, 0.15);
+  border-radius: 20px;
   text-align: center;
-  margin-top: 60px;
 }
 
 .no-food h3 {
-  color: #222;
-  margin-bottom: 10px;
+  color: #ffffff;
+  font-size: 1.4rem;
+  margin-bottom: 12px;
 }
 
 .no-food p {
-  color: #777;
+  color: #a3a3a3;
+  font-size: 0.95rem;
 }
 
-/* Mobile */
+/* TABLET */
 
-@media (max-width:768px){
-
-.menu-header h1{
-    font-size:36px;
+@media (max-width: 992px) {
+  .menu-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
 }
 
-}
+/* MOBILE */
 
-@media (max-width:500px){
+@media (max-width: 576px) {
+  .menu-page {
+    padding: 85px 0;
+  }
 
-.menu-page{
-    padding:70px 15px;
-}
+  .menu-header {
+    margin-bottom: 35px;
+  }
 
-.menu-header h1{
-    font-size:30px;
-}
+  .menu-header h1 {
+    font-size: 2.3rem;
+  }
 
-.category-filter{
-    gap:10px;
-}
+  .category-filter {
+    gap: 9px;
+    margin: 28px 0 35px;
+  }
 
-.category-filter button{
-    padding:8px 16px;
-    font-size:14px;
-}
+  .category-filter button {
+    padding: 10px 16px;
+    font-size: 0.82rem;
+  }
 
+  .menu-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
 }

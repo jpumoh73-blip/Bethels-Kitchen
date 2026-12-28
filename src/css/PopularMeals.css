@@ -1,10 +1,74 @@
-.popular-meals{
-    padding:100px 0;
-    background:#FFF8F0;
+
+/* =========================
+   POPULAR MEALS
+========================= */
+
+.popular-meals {
+  position: relative;
+  padding: 100px 0;
+  background: #080808;
+  overflow: hidden;
+  isolation: isolate;
 }
 
-.foods-grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(270px,1fr));
-    gap:30px;
+.popular-meals::before {
+  content: "";
+  position: absolute;
+  top: 20%;
+  right: -180px;
+  width: 400px;
+  height: 400px;
+  background: rgba(250, 204, 21, 0.07);
+  filter: blur(120px);
+  border-radius: 50%;
+  z-index: -1;
+}
+
+.popular-meals .section-title {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.popular-meals .section-title h2 {
+  color: #ffffff;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+
+.popular-meals .section-title p {
+  color: #a3a3a3;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.foods-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  align-items: stretch;
+}
+
+/* TABLET */
+@media (max-width: 992px) {
+  .foods-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 576px) {
+  .popular-meals {
+    padding: 75px 0;
+  }
+
+  .popular-meals .section-title {
+    margin-bottom: 35px;
+  }
+
+  .foods-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
 }

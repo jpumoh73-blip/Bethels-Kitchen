@@ -8,7 +8,6 @@ import { CartProvider } from "./context/CartContext";
 
 import "./css/global.css";
 import "./css/variables.css";
-import "./css/animations.css";
 import "./css/responsive.css";
 import "./css/App.css";
 
